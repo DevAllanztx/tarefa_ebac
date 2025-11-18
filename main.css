@@ -1,0 +1,160 @@
+
+body {
+    background-color: rgb(48, 48, 48); /* roxo escuro, exemplo */
+    margin: 0;    /* remove margens automáticas do navegador */
+    padding: 0;
+}
+
+
+header {
+    font-family: "Press Start 2P", system-ui;
+}
+
+header h1 {
+    background-color: rgb(153, 153, 153);
+    color: rgb(210, 253, 92);
+    padding: 30px 20px;
+    margin: 0
+}
+
+
+.noticia img {
+    height: 350px;
+}
+
+.noticia {
+    display: flex;              /* coloca imagem e texto lado a lado */
+    align-items: flex-start;    /* alinha pelo topo */
+    gap: 20px;                  /* espaço entre imagem e texto */
+    margin: 20px 0;
+    font-family: "Oxanium", sans-serif;
+}
+
+.ghost img {
+    height:400px;
+}
+
+.ghost {
+    display: flex;              /* coloca imagem e texto lado a lado */
+    align-items: flex-start;    /* alinha pelo topo */
+    gap: 20px;                  /* espaço entre imagem e texto */
+    margin: 20px 0;
+    font-family: "Oxanium", sans-serif;
+}
+
+p {
+    color: #91be91; /* cor do texto*/
+}
+
+
+.notice img {
+    height: 400px;
+}
+
+.notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.p2 {
+    color: #91be91; /* cor do texto*/
+}
+
+.secundaria {
+  color: #00ff55;          /* cor verde chamativa */
+  font-weight: bold;       /* deixa o número em negrito */
+  font-size: 24px;         /* aumenta o tamanho da nota */
+  background-color: #222;  /* fundo escuro pra destacar */
+  padding: 4px 10px;       /* espaço interno */
+  border-radius: 8px;      /* cantos arredondados */
+}
+
+.ultim {
+    font-family: "Outfit", sans-serif;
+}
+
+.contact-methods {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.social-links img {
+    height: 24px;
+}
+
+.social-links li {
+    display: inline;
+    margin-right: 8px;
+    
+}
+
+.social-container {
+    text-align: center;      /* Centraliza tudo */
+    margin-top: 20px;
+}
+
+.social-links {
+    margin-top: 10px;        /* Espaço entre o título e as redes */
+}
+
+.social-links a {
+    margin: 0 10px;          /* Espaço entre cada rede */
+    text-decoration: none;
+    font-size: 18px;
+    color: #333;
+}
+
+
+
+footer {
+    background-color: #0a0a0a;
+    color: #fff;
+    padding: 30px 20px;
+    margin: 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-title {
+    font-size: 20px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.social-links img {
+    width: 35px;
+    height: 35px;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+
+
+
+
